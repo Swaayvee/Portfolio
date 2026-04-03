@@ -46,14 +46,14 @@ const PageCompetencesBUT3 = () => {
 
   const progressionSteps = [
     {
-      title: "BUT 1 / BUT 2 (Actuel)",
-      content: "Période socle pour acquérir les bases en développement, systèmes, réseaux et bases de données."
+      title: "BUT 1 / BUT 2 (Situation Actuelle)",
+      content: "Acquisition du socle technique commun, validation des compétences fondamentales (Administration, Données, Collaboration) et choix du parcours RACDV."
     },
     {
-      title: "BUT 3 (Année prochaine)",
+      title: "BUT 3 (Spécialisation)",
       content: (
         <>
-          Spécialisation <strong>RACDV</strong> : Focus sur le cycle de vie applicatif complet, de la conception à la validation.
+          Parcours <strong>RACDV</strong> : Transition vers un focus complet sur le cycle de vie applicatif complet de la conception à la réalisation avancée.
         </>
       )
     }
@@ -66,12 +66,12 @@ const PageCompetencesBUT3 = () => {
         badgeText="Niveau 2 Validé"
         description={(
           <>
-            Mes deux premières années en <strong>BUT Informatique</strong> m'ont permis de consolider un socle technique complet sur l'ensemble du référentiel national.
+            Actuellement en <strong>2ème année de BUT Informatique</strong> au sein du parcours <strong>RACDV</strong>, j'ai consolidé un socle technique complet sur l'ensemble du référentiel national au cours de mes quatre premiers semestres.
           </>
         )}
         infoText={(
           <>
-            En choisissant le parcours <strong className="text-neutral-200 uppercase tracking-tight">Réalisation d'Applications (RACDV)</strong> pour ma 3ème année, les trois compétences suivantes ne sont plus approfondies, marquant la fin de leur progression académique au profit de ma spécialisation.
+            Le passage en 3ème année marque la <strong>finalisation académique</strong> de ces trois compétences clés. En tant qu'étudiant en parcours <strong className="text-neutral-200 uppercase tracking-tight">Réalisation d'Applications (RACDV)</strong>, ces piliers sont désormais considérés comme acquis, me permettant de me concentrer exclusivement sur la spécialisation en conception et développement logiciel.
           </>
         )}
       />
