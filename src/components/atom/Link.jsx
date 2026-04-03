@@ -1,16 +1,16 @@
 import { Link as RouterLink } from "react-router-dom";
 
-const Link = ({ style, href, to, children, ...props }) => {
+const Link = ({ className, href, to, children, ...props }) => {
   if (to) {
     return (
-      <RouterLink className={style} to={to} {...props}>
+      <RouterLink className={className} to={to} {...props}>
         {children}
       </RouterLink>
     );
   }
 
   return (
-    <a className={style} href={href} {...props}>
+    <a className={className} href={href} {...props}>
       {children}
     </a>
   );

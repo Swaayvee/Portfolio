@@ -4,7 +4,7 @@ const Contact = () => {
   return (
     <div className="flex flex-row-reverse gap-4">
       <Link
-        style="hover:text-purple-400 duration-300 flex items-center"
+        className="hover:text-purple-400 duration-300 flex items-center"
         href="mailto:touron.arthur77@gmail.com"
       >
         <span className="w-6 h-6 material-symbols-outlined">mail</span>

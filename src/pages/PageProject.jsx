@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { useLocation, Link } from "react-router-dom";
+import { useLocation, Link as RouterLink } from "react-router-dom";
+import Badge from "../components/atom/Badge";
 
 const PageProject = () => {
   const location = useLocation();
@@ -15,18 +16,17 @@ const PageProject = () => {
         <p className="text-neutral-400">
           Les données du projet semblent manquantes.
         </p>
-        <Link
+        <RouterLink
           to="/"
           className="px-6 py-2 rounded-lg bg-neutral-800 hover:bg-neutral-700 text-white transition-colors border border-neutral-700"
         >
           Retour à l'accueil
-        </Link>
+        </RouterLink>
       </div>
     );
   }
 
-  const { title, langage, framework, typeProjet, description, link, images, contexte } =
-    data;
+  const { title, langage, framework, typeProjet, description, link, images, contexte, competences, bilan } = data;
 
   const technologies = (langage + (framework ? `, ${framework}` : ""))
     .split(/,| et /)
@@ -34,7 +34,7 @@ const PageProject = () => {
 
   return (
     <div className="flex flex-col gap-6 pb-20 max-w-7xl mx-auto w-full">
-      <Link
+      <RouterLink
         to="/#projects"
         className="self-start inline-flex items-center gap-2 text-neutral-400 hover:text-white transition-colors group py-2"
       >
@@ -44,14 +44,14 @@ const PageProject = () => {
         <span className="text-sm font-medium uppercase tracking-wider">
           Retour aux projets
         </span>
-      </Link>
+      </RouterLink>
 
       <section className="flex flex-col gap-8 p-6 md:p-10 border border-neutral-600 rounded-3xl bg-neutral-900/90 shadow-2xl backdrop-blur-sm">
         <div className="border-b border-neutral-700/50 pb-8 space-y-6">
           <div className="flex flex-wrap items-center gap-3">
-            <span className="px-3 py-1 rounded-full text-xs font-semibold bg-blue-500/10 text-blue-400 border border-blue-500/20 uppercase tracking-widest shadow-[0_0_10px_rgba(59,130,246,0.1)]">
+            <Badge colorClass="bg-blue-500/10 text-blue-400 border-blue-500/20 text-[10px]">
               {typeProjet}
-            </span>
+            </Badge>
           </div>
 
           <h1 className="text-4xl md:text-6xl font-bold bg-linear-to-r from-white via-neutral-200 to-neutral-500 bg-clip-text text-transparent">
@@ -89,13 +89,44 @@ const PageProject = () => {
               </h3>
               <div className="text-neutral-300 text-lg leading-loose space-y-4">
                 <p>{contexte}</p>
-                <p>{description}</p>
+                <p>{description.replace("Local Sotrage", "Local Storage")}</p>
               </div>
             </div>
 
-            <div className="flex gap-4 pt-4">
-              {link && link.site ? (
-                <Link
+            {competences && (
+              <div className="space-y-4 pt-6 border-t border-neutral-800">
+                <h3 className="text-lg font-semibold text-white flex items-center gap-2">
+                  <span className="material-symbols-outlined text-blue-400">
+                    verified
+                  </span>
+                  Compétences développées
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  {competences.map((skill, index) => (
+                    <div key={index} className="flex items-center gap-3 p-3 rounded-xl bg-neutral-900/50 border border-neutral-800 text-sm text-neutral-300">
+                      <span className="w-1.5 h-1.5 rounded-full bg-blue-500 shadow-[0_0_8px_rgba(59,130,246,0.5)]"></span>
+                      {skill}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {bilan && (
+              <div className="p-6 rounded-2xl bg-linear-to-br from-neutral-800/40 to-neutral-900/60 border border-neutral-700/50 shadow-inner">
+                 <h3 className="text-lg font-semibold text-white flex items-center gap-2 mb-3">
+                    <span className="material-symbols-outlined text-emerald-400">psychology</span>
+                    Bilan technique et personnel
+                 </h3>
+                 <p className="text-neutral-300 italic leading-relaxed">
+                   "{bilan}"
+                 </p>
+              </div>
+            )}
+
+            <div className="flex flex-wrap gap-4 pt-4">
+              {link && link.site && (
+                <RouterLink
                   to={link.site}
                   className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-black font-semibold hover:bg-neutral-200 transition-colors"
                 >
@@ -103,34 +134,43 @@ const PageProject = () => {
                     rocket_launch
                   </span>
                   Voir le site
-                </Link>
-              ) : (
-                <button
-                  disabled
-                  className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-black font-semibold opacity-50 cursor-not-allowed"
-                >
-                  <span className="material-symbols-outlined">
-                    rocket_launch
-                  </span>
-                  Voir le site
-                </button>
+                </RouterLink>
               )}
-              {link && link.code ? (
-                <Link
-                  to={link.code}
-                  className="flex items-center gap-2 px-6 py-3 rounded-xl bg-neutral-800 text-white font-semibold border border-neutral-700 hover:bg-neutral-700 transition-colors"
-                >
-                  <span className="material-symbols-outlined">code</span>
-                  Code source
-                </Link>
-              ) : (
-                <button
-                  disabled
-                  className="flex items-center gap-2 px-6 py-3 rounded-xl bg-neutral-800 text-white font-semibold border border-neutral-700 opacity-50 cursor-not-allowed"
-                >
-                  <span className="material-symbols-outlined">code</span>
-                  Code source
-                </button>
+              
+              {/* Affichage dynamique des liens de code uniquement s'ils sont valides */}
+              {link && link.code && (
+                <>
+                  {/* Cas lien unique */}
+                  {!Array.isArray(link.code) && link.code !== "#" && (
+                    <RouterLink
+                      to={link.code}
+                      className="flex items-center gap-2 px-6 py-3 rounded-xl bg-neutral-800 text-white font-semibold border border-neutral-700 hover:bg-neutral-700 transition-colors"
+                    >
+                      <span className="material-symbols-outlined">code</span>
+                      Code source
+                    </RouterLink>
+                  )}
+
+                  {/* Cas liens multiples */}
+                  {Array.isArray(link.code) && link.code.filter(l => l.url !== "#").map((item, idx) => (
+                    <RouterLink
+                      key={idx}
+                      to={item.url}
+                      className="flex items-center gap-2 px-6 py-3 rounded-xl bg-neutral-800 text-white font-semibold border border-neutral-700 hover:bg-neutral-700 transition-colors"
+                    >
+                      <span className="material-symbols-outlined text-neutral-400">code</span>
+                      <span>{item.label}</span>
+                    </RouterLink>
+                  ))}
+                </>
+              )}
+
+              {/* Message si aucun lien de code valide n'est présent */}
+              {(!link || !link.code || (Array.isArray(link.code) && link.code.every(l => l.url === "#")) || link.code === "#") && (
+                <div className="flex items-center gap-3 py-3 px-5 rounded-2xl bg-neutral-900/50 border border-neutral-800/80 text-neutral-500 italic text-sm">
+                  <span className="material-symbols-outlined text-neutral-600 text-lg">lock</span>
+                  Code source indisponible (Dépôt privé ou archive IUT)
+                </div>
               )}
             </div>
           </div>

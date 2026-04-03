@@ -1,6 +1,6 @@
 import Card from "./../components/molecule/Card";
-import APropos from "../components/molecule/APropos";
-import FuturPro from "./../components/molecule/FuturPro";
+import APropos from "../components/organism/APropos";
+import FuturPro from "../components/organism/FuturPro";
 import Link from "./../components/atom/Link";
 
 const projects = [
@@ -20,10 +20,18 @@ const projects = [
       code: "https://github.com/Swaayvee/Portfolio",
     },
     images: {
-      main: "/assets/Portfolio/generalView.png",
-      code: "/assets/Portfolio/codeCard.png",
-      other: "/assets/Portfolio/liquidGlassEffect_ProjectPresentation.png",
+      main: "/assets/Portfolio/general-view.png",
+      code: "/assets/Portfolio/atomic-structure.png",
+      other: "/assets/Portfolio/project-details.png",
     },
+    competences: [
+      "Décomposition atomique des composants React",
+      "Gestion d'état avec les Hooks (useState, useEffect)",
+      "Stylisation avancée avec Tailwind CSS v4",
+      "Optimisation du référencement (SEO)",
+      "Responsive design et accessibilité"
+    ],
+    bilan: "Ce projet a été ma première immersion dans l'écosystème React. J'ai appris à structurer un projet de manière atomique pour garantir sa scalabilité et sa maintenance."
   },
   {
     title: "To-do list",
@@ -35,7 +43,7 @@ const projects = [
     contexte:
       "Lors des grandes vacances 2024-2025, j'ai décidé de créer une application de gestion de tâches simple et efficace avec un système de date et de priorité dont l'objectif était d'apprendre un framework web, Angular. To-do List était un projet fait seul dont le but était de mettre en pratique ce que j'avais appris.",
     description:
-      "Ce projet utilise donc des composants Angular appelés ’component’. Pour cela j'ai créé une application web avec un système de stockage des informations avec la base de données 'Local Sotrage' permettant de stocker toutes les informations côté client. Il y a aussi un système de connexion avec Gmail, cependant je n'ai pas réussi à créer un compte dont toutes les informations liées à l'utilisateur étaient gardées en fonction de son e-mail.",
+      "Ce projet utilise donc des composants Angular appelés ’component’. Pour cela j'ai créé une application web avec un système de stockage des informations avec la base de données 'Local Storage' permettant de stocker toutes les informations côté client. Il y a aussi un système de connexion avec Gmail, cependant je n'ai pas réussi à créer un compte dont toutes les informations liées à l'utilisateur étaient gardées en fonction de son e-mail.",
     link:{
       site: "https://to-do-project-angular.firebaseapp.com/",
     },
@@ -44,6 +52,14 @@ const projects = [
       code: "/assets/To-Do-Angular/codeLocalStorageToDo.png",
       other: "/assets/To-Do-Angular/editTask.png",
     },
+    competences: [
+      "Développement de Single Page Application (SPA)",
+      "Gestion du routage avec Angular Router",
+      "Persistance des données via LocalStorage",
+      "Typage fort avec TypeScript",
+      "Intégration de services tiers (Firebase Auth)"
+    ],
+    bilan: "Développer cette application m'a permis de comprendre le cycle de vie des composants Angular et l'importance du typage rigoureux avec TypeScript pour éviter les bugs au moment de l'exécution."
   },
   {
     title: "Co Vote",
@@ -65,6 +81,45 @@ const projects = [
       other: "/assets/Co-Vote/configurationQuestion.png",
       code: "/assets/Co-Vote/codeFonctionAntiInjectionSQL.png"
     },
+    competences: [
+      "Architecture logicielle Pattern MVC",
+      "Programmation Orientée Objet (POO) en PHP",
+      "Sécurisation des requêtes (Blindage SQL)",
+      "Gestion de base de données relationnelle (MySQL)",
+      "Collaboration d'équipe en méthode Agile (SCRUM)"
+    ],
+    bilan: "Ce projet m'a permis de comprendre l'importance d'une architecture MVC propre pour séparer les données des vues, facilitant la maintenance d'une application complexe."
+  },
+  {
+    title: "Pokemon TCG",
+    langage: "Java",
+    framework: "JavaFX",
+    typeProjet: "Projet scolaire",
+    summary:
+      "Simulation interactive du jeu de cartes Pokémon avec interface graphique et gestion des combats.",
+    contexte:
+      "Réalisé au second semestre de BUT 1, ce projet s'est déroulé en deux phases distinctes : une première phase dédiée exclusivement au co-développement de la logique métier (moteur de jeu via parsing d'actions textuelles) et une seconde phase consacrée uniquement à la réalisation de l'interface graphique en JavaFX.",
+    description:
+      "L'application permet de simuler une partie complète entre deux joueurs. Lors de la phase 1, j'ai co-implémenté le moteur de jeu en respectant strictement les règles du TCG Pokemon. La phase 2 a consisté à concevoir une interface JavaFX dynamique capable de s'interfacer avec cette logique métier pré-existante. Ce projet a été un exercice majeur sur la séparation des responsabilités et le découplage entre le moteur de calcul et l'affichage utilisateur.",
+    link: {
+      code: [
+        { label: "Moteur de jeu (Java)", url: "#" },
+        { label: "Interface (JavaFX)", url: "#" }
+      ]
+    },
+    images: {
+      main: "/assets/PokemonTCG/main-screen.png",
+      code: "/assets/PokemonTCG/code-logic.png",
+      other: "/assets/PokemonTCG/uml-diagram.png"
+    },
+    competences: [
+      "Implémentation de règles métier complexes en Java",
+      "Conception d'interfaces graphiques (IHM) avec JavaFX",
+      "Séparation entre la logique du jeu et l'interface graphique",
+      "Gestion d'états complexes et effets de cartes avancés",
+      "Analyse et compréhension d'un code métier pré-existant"
+    ],
+    bilan: "Ce projet m'a appris à interfacer une UI moderne avec un moteur logique rigoureux. J'ai compris comment structurer mon code pour que chaque partie garde sa responsabilité propre."
   },
 ];
 

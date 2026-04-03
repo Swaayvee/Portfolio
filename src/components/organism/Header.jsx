@@ -6,7 +6,7 @@ const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 z-50 w-full bg-neutral-950/80 backdrop-blur-sm border-b border-neutral-800 transition-all duration-300">
+    <header className="fixed top-0 z-50 w-full bg-neutral-950/40 backdrop-blur-2xl border-b border-white/10 transition-all duration-500 shadow-[0_4px_32px_rgba(0,0,0,0.4)]">
       <div className="flex justify-between items-center py-3 px-6 md:px-10">
         <div className="hidden md:flex w-full justify-between items-center">
           <Nav />
@@ -27,7 +27,7 @@ const Header = () => {
       </div>
 
       <div
-        className={`md:hidden absolute top-full left-0 w-full bg-neutral-900 border-b border-neutral-800 shadow-2xl overflow-hidden transition-all duration-300 ease-in-out ${
+        className={`md:hidden absolute top-full left-0 w-full bg-neutral-950/60 backdrop-blur-2xl border-b border-white/10 shadow-2xl overflow-hidden transition-all duration-500 ease-in-out ${
           isOpen ? "max-h-[500px] opacity-100" : "max-h-0 opacity-0"
         }`}
       >
