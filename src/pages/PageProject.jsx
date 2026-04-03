@@ -137,10 +137,8 @@ const PageProject = () => {
                 </RouterLink>
               )}
               
-              {/* Affichage dynamique des liens de code uniquement s'ils sont valides */}
               {link && link.code && (
                 <>
-                  {/* Cas lien unique */}
                   {!Array.isArray(link.code) && link.code !== "#" && (
                     <RouterLink
                       to={link.code}
@@ -151,7 +149,6 @@ const PageProject = () => {
                     </RouterLink>
                   )}
 
-                  {/* Cas liens multiples */}
                   {Array.isArray(link.code) && link.code.filter(l => l.url !== "#").map((item, idx) => (
                     <RouterLink
                       key={idx}
@@ -165,7 +162,6 @@ const PageProject = () => {
                 </>
               )}
 
-              {/* Message si aucun lien de code valide n'est présent */}
               {(!link || !link.code || (Array.isArray(link.code) && link.code.every(l => l.url === "#")) || link.code === "#") && (
                 <div className="flex items-center gap-3 py-3 px-5 rounded-2xl bg-neutral-900/50 border border-neutral-800/80 text-neutral-500 italic text-sm">
                   <span className="material-symbols-outlined text-neutral-600 text-lg">lock</span>

@@ -1,4 +1,5 @@
 
+import { Link as RouterLink } from "react-router-dom";
 import CompetenceHeader from "../components/molecule/CompetenceHeader";
 import ProgressionCard from "../components/molecule/ProgressionCard";
 import CompetenceCard from "../components/molecule/CompetenceCard";
@@ -95,16 +96,26 @@ const PageCompetencesBUT3 = () => {
           title="Ma progression en BUT Informatique"
           steps={progressionSteps}
         />
+        
+        <div className="lg:col-span-3 p-8 rounded-3xl bg-linear-to-br from-neutral-800/40 to-neutral-900/60 border border-white/10 shadow-inner backdrop-blur-xl">
+           <h3 className="text-xl font-bold text-white flex items-center gap-3 mb-4">
+              <span className="material-symbols-outlined text-emerald-400">psychology</span>
+              Bilan d'étape & Réflexion
+           </h3>
+           <p className="text-neutral-300 italic leading-relaxed text-lg">
+             "Au terme de ces deux années de tronc commun, je possède désormais les bases solides nécessaires pour appréhender sereinement ma 3ème année. La validation de ces trois compétences (Systèmes, Données, Collaboration) constitue le socle sur lequel je vais pouvoir bâtir mes futures expertises en conception et développement d'applications."
+           </p>
+        </div>
       </section>
 
       <div className="flex justify-center mt-8">
-        <a
-          href="/"
-          className="flex items-center gap-2 px-6 py-3 rounded-full bg-neutral-100 text-neutral-900 font-bold hover:bg-neutral-300 transition-all duration-300"
+        <RouterLink
+          to="/#projects"
+          className="flex items-center gap-3 px-8 py-4 rounded-2xl bg-white text-black font-bold hover:bg-neutral-200 transition-all duration-300 shadow-xl"
         >
           <span className="material-symbols-outlined">arrow_back</span>
-          Retour au reste du portfolio
-        </a>
+          Retour aux projets
+        </RouterLink>
       </div>
     </div>
   );
