@@ -22,7 +22,7 @@ const projects = [
     images: {
       main: "/assets/Portfolio/general-view.png",
       code: "/assets/Portfolio/atomic-structure.png",
-      other: "/assets/Portfolio/project-details.png",
+      other: "/assets/Portfolio/responsive.png",
     },
     competences: [
       "Décomposition atomique des composants React",
