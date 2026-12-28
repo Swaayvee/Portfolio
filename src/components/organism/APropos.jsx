@@ -1,10 +1,9 @@
 import React from "react";
 import SectionContainer from "../atom/SectionContainer";
 
-const InfoSection = ({ title, icon, iconColorClass, children }) => (
+const InfoSection = ({ title, children }) => (
   <div className="space-y-4">
     <h3 className="text-lg font-semibold text-white flex items-center gap-2">
-      <span className={`material-symbols-outlined ${iconColorClass}`}>{icon}</span>
       {title}
     </h3>
     <div className="space-y-4 text-sm text-neutral-400">
@@ -55,7 +54,7 @@ const APropos = () => {
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
-              <InfoSection title="Traits de personnalité" icon="psychology" iconColorClass="text-blue-400">
+              <InfoSection title="Traits de personnalité">
                 <p>
                   D'un naturel <strong className="text-neutral-200">autonome</strong> et <strong className="text-neutral-200">persévérant</strong>, j'aime décomposer les problèmes complexes pour en comprendre les mécanismes profonds. Cette approche analytique m'a permis d'appréhender de nouveaux frameworks, comme React ou Angular, en explorant leur documentation technique au-delà des simples tutoriels.
                 </p>
@@ -64,7 +63,7 @@ const APropos = () => {
                 </p>
               </InfoSection>
 
-              <InfoSection title="Centres d'intérêt" icon="sports_basketball" iconColorClass="text-emerald-400">
+              <InfoSection title="Centres d'intérêt">
                 <p>
                   Passionné par la <strong>musique</strong> et adepte du <strong>basketball</strong> en loisir, j'apprécie les moments de détente qui demandent à la fois concentration et rythme.
                 </p>

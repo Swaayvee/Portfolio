@@ -165,7 +165,6 @@ const PageHome = () => {
           download="CV_Touron_Arthur.pdf"
           className="flex items-center gap-1 border border-white p-2 rounded-lg hover:bg-white hover:text-neutral-950 transition-all duration-750"
         >
-          <span className="material-symbols-outlined">download</span>
           Télécharger mon CV
         </a>
       </div>

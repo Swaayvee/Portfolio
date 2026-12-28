@@ -38,9 +38,6 @@ const PageProject = () => {
         to="/#projects"
         className="self-start inline-flex items-center gap-2 text-neutral-400 hover:text-white transition-colors group py-2"
       >
-        <span className="material-symbols-outlined text-xl group-hover:-translate-x-1 transition-transform">
-          arrow_back
-        </span>
         <span className="text-sm font-medium uppercase tracking-wider">
           Retour aux projets
         </span>
@@ -62,10 +59,7 @@ const PageProject = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           <div className="lg:col-span-7 flex flex-col gap-10">
             <div className="space-y-4">
-              <h3 className="max-lg:text-base text-lg font-semibold text-white flex items-center gap-2">
-                <span className="material-symbols-outlined text-neutral-500">
-                  code
-                </span>
+              <h3 className="max-lg:text-base text-lg font-semibold text-white">
                 Technologies utilisées
               </h3>
               <div className="flex flex-wrap gap-2">
@@ -81,10 +75,7 @@ const PageProject = () => {
             </div>
 
             <div className="space-y-4">
-              <h3 className="text-lg font-semibold text-white flex items-center gap-2">
-                <span className="material-symbols-outlined text-neutral-500">
-                  description
-                </span>
+              <h3 className="text-lg font-semibold text-white">
                 À propos du projet
               </h3>
               <div className="text-neutral-300 text-lg leading-loose space-y-4">
@@ -95,10 +86,7 @@ const PageProject = () => {
 
             {competences && (
               <div className="space-y-4 pt-6 border-t border-neutral-800">
-                <h3 className="text-lg font-semibold text-white flex items-center gap-2">
-                  <span className="material-symbols-outlined text-blue-400">
-                    verified
-                  </span>
+                <h3 className="text-lg font-semibold text-white">
                   Compétences développées
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -114,8 +102,7 @@ const PageProject = () => {
 
             {bilan && (
               <div className="p-6 rounded-2xl bg-linear-to-br from-neutral-800/40 to-neutral-900/60 border border-neutral-700/50 shadow-inner">
-                 <h3 className="text-lg font-semibold text-white flex items-center gap-2 mb-3">
-                    <span className="material-symbols-outlined text-emerald-400">psychology</span>
+                 <h3 className="text-lg font-semibold text-white mb-3">
                     Bilan technique et personnel
                  </h3>
                  <p className="text-neutral-300 italic leading-relaxed">
@@ -130,9 +117,6 @@ const PageProject = () => {
                   to={link.site}
                   className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-black font-semibold hover:bg-neutral-200 transition-colors"
                 >
-                  <span className="material-symbols-outlined">
-                    rocket_launch
-                  </span>
                   Voir le site
                 </RouterLink>
               )}
@@ -144,7 +128,6 @@ const PageProject = () => {
                       to={link.code}
                       className="flex items-center gap-2 px-6 py-3 rounded-xl bg-neutral-800 text-white font-semibold border border-neutral-700 hover:bg-neutral-700 transition-colors"
                     >
-                      <span className="material-symbols-outlined">code</span>
                       Code source
                     </RouterLink>
                   )}
@@ -155,7 +138,6 @@ const PageProject = () => {
                       to={item.url}
                       className="flex items-center gap-2 px-6 py-3 rounded-xl bg-neutral-800 text-white font-semibold border border-neutral-700 hover:bg-neutral-700 transition-colors"
                     >
-                      <span className="material-symbols-outlined text-neutral-400">code</span>
                       <span>{item.label}</span>
                     </RouterLink>
                   ))}
@@ -164,7 +146,6 @@ const PageProject = () => {
 
               {(!link || !link.code || (Array.isArray(link.code) && link.code.every(l => l.url === "#")) || link.code === "#") && (
                 <div className="flex items-center gap-3 py-3 px-5 rounded-2xl bg-neutral-900/50 border border-neutral-800/80 text-neutral-500 italic text-sm">
-                  <span className="material-symbols-outlined text-neutral-600 text-lg">lock</span>
                   Code source indisponible (Dépôt privé ou archive IUT)
                 </div>
               )}
@@ -186,9 +167,6 @@ const PageProject = () => {
                 </button>
               ) : (
                 <div className="absolute inset-0 flex flex-col items-center justify-center text-neutral-600 gap-3 group-hover:text-neutral-500 transition-colors z-10">
-                  <span className="material-symbols-outlined text-6xl">
-                    image
-                  </span>
                   <span className="text-sm font-medium uppercase tracking-widest">
                     Aperçu principal
                   </span>
@@ -213,11 +191,7 @@ const PageProject = () => {
                     />
                   </button>
                 ) : (
-                  <div className="w-full h-full flex items-center justify-center text-neutral-700">
-                    <span className="material-symbols-outlined">
-                      screenshot_monitor
-                    </span>
-                  </div>
+                  <div className="w-full h-full flex items-center justify-center text-neutral-700 text-sm">Aperçu</div>
                 )}
               </div>
               <div className="aspect-square rounded-xl border border-neutral-700 bg-neutral-800/50 overflow-hidden relative group">
@@ -233,11 +207,7 @@ const PageProject = () => {
                     />
                   </button>
                 ) : (
-                  <div className="w-full h-full flex items-center justify-center text-neutral-700">
-                    <span className="material-symbols-outlined">
-                      photo_library
-                    </span>
-                  </div>
+                  <div className="w-full h-full flex items-center justify-center text-neutral-700 text-sm">Code</div>
                 )}
               </div>
             </div>
@@ -254,7 +224,7 @@ const PageProject = () => {
             className="absolute top-4 right-4 p-2 text-white/50 hover:text-white transition-colors cursor-pointer"
             onClick={() => setSelectedImage(!selectedImage)}
           >
-            <span className="material-symbols-outlined text-4xl">close</span>
+            <span className="text-2xl">Fermer</span>
           </button>
           <img
             src={selectedImage}

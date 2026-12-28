@@ -19,9 +19,7 @@ const Header = () => {
             className="text-white p-1 hover:bg-neutral-800 rounded transition-colors"
             aria-label="Toggle menu"
           >
-            <span className="material-symbols-outlined text-3xl">
-              {isOpen ? "close" : "menu"}
-            </span>
+            {isOpen ? "Fermer" : "Menu"}
           </button>
         </div>
       </div>

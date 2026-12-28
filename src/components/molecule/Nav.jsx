@@ -17,9 +17,6 @@ const Nav = ({ className = "", onClick }) => {
       <Link className={linkClass} to="/#projects" onClick={onClick}>
         Projets
       </Link>
-      <Link className={linkClass} to="/competences-but3" onClick={onClick}>
-        Compétences BUT 3
-      </Link>
     </nav>
   );
 };
