@@ -5,6 +5,32 @@ import Link from "./../components/atom/Link";
 
 const projects = [
   {
+    title: "Livraison e-commerce",
+    langage: "À préciser",
+    framework: "À préciser",
+    typeProjet: "Projet scolaire",
+    summary: "Conception d'un système pour organiser le parcours des commandes, de leur préparation à leur livraison.",
+    contexte: "Ce projet porte sur la mise en place d'un système de livraison associé à une activité de commerce en ligne. Il faut prendre en compte le parcours d'une commande après son achat : préparation, prise en charge, acheminement et remise au client. L'objectif est de rendre ces étapes compréhensibles et de faciliter leur suivi.",
+    description: "La solution doit structurer les informations utiles au traitement d'une livraison et permettre de suivre l'évolution d'une commande. La réflexion couvre les différents acteurs concernés, les états possibles d'une livraison et la circulation des informations entre la commande et son acheminement. Les fonctionnalités finales, les choix techniques et les éventuelles interfaces seront ajoutés lorsque le périmètre du projet sera confirmé.",
+    link: {},
+    images: {},
+    competences: ["Analyse d'un besoin métier", "Modélisation d'un processus", "Structuration des données liées aux commandes", "Conception d'une solution e-commerce", "Prise en compte du suivi utilisateur"],
+    bilan: "Ce projet permet de travailler sur la traduction d'un besoin métier en étapes et informations concrètes. Le bilan sera complété après la réalisation, avec les choix retenus et les difficultés rencontrées."
+  },
+  {
+    title: "Site de l’Office du commerce",
+    langage: "À préciser",
+    framework: "À préciser",
+    typeProjet: "Projet scolaire",
+    summary: "Création d'un site pour présenter l’Office du commerce et rendre ses informations plus accessibles.",
+    contexte: "Ce projet consiste à concevoir un site web pour l’Office du commerce. Le site doit aider les visiteurs à comprendre le rôle de la structure et à trouver facilement les informations qu'elle souhaite communiquer. Le contenu doit être organisé en fonction des besoins du public et des objectifs de l'Office.",
+    description: "Le travail comprend la réflexion sur l'arborescence, la hiérarchie des informations et la présentation des contenus. L'interface doit rester lisible et utilisable sur différents écrans, avec une navigation simple et des pages cohérentes entre elles. Le détail des fonctionnalités, la répartition du travail, les technologies utilisées et les contraintes du commanditaire restent à confirmer pour décrire précisément la réalisation.",
+    link: {},
+    images: {},
+    competences: ["Analyse des besoins d'un commanditaire", "Organisation et hiérarchisation des contenus", "Conception d'une arborescence", "Conception d'une interface responsive", "Communication autour d'un projet web"],
+    bilan: "Ce projet met l'accent sur la compréhension d'un besoin de communication et sa traduction en une structure de site claire. Le bilan sera complété avec les retours du commanditaire et les choix réalisés pendant le développement."
+  },
+  {
     title: "Portfolio",
     langage: "JavaScript et JSX",
     framework: "React et TailwindCSS",
@@ -110,7 +136,7 @@ const projects = [
     images: {
       main: "/assets/PokemonTCG/main-screen.png",
       code: "/assets/PokemonTCG/code-logic.png",
-      other: "/assets/PokemonTCG/uml-diagram.png"
+      other: "/assets/PokemonTCG/diagramme_classes_squelette.png"
     },
     competences: [
       "Implémentation de règles métier complexes en Java",
