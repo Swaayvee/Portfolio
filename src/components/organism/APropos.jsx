@@ -18,7 +18,7 @@ const APropos = () => (
           <span className="rounded-full border border-neutral-700 px-3 py-1.5">Esprit d’équipe</span>
         </div>
       </div>
-      <div className="relative mx-auto h-52 w-52 shrink-0 overflow-hidden rounded-full border border-neutral-700 bg-neutral-800 md:mx-0 md:h-60 md:w-60">
+      <div className="relative mx-auto h-52 w-52 shrink-0 self-center overflow-hidden rounded-full border border-neutral-700 bg-neutral-800 md:mx-0 md:ml-auto md:h-60 md:w-60">
         <img src="/assets/photoProfile.png" className="h-full w-full object-cover object-top scale-110" alt="Portrait d’Arthur Touron" />
       </div>
     </div>
@@ -26,7 +26,7 @@ const APropos = () => (
     <div className="grid gap-6 border-t border-neutral-800 pt-6 md:grid-cols-[1fr_auto] md:items-end">
       <div>
         <h2 className="text-sm font-medium uppercase tracking-wider text-neutral-500">Parcours</h2>
-        <p className="mt-2 text-neutral-200">BUT Informatique, 2ᵉ année</p>
+        <p className="mt-2 text-neutral-200">BUT Informatique, 3ᵉ année</p>
         <p className="text-sm text-neutral-500">IUT de Montpellier-Sète · parcours RACDV</p>
       </div>
       <p className="max-w-md text-sm leading-6 text-neutral-400">Les SAÉ me permettent de mettre en pratique les notions vues en cours et de les confronter aux besoins d’un projet concret.</p>

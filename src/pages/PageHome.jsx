@@ -6,29 +6,29 @@ import Link from "./../components/atom/Link";
 const projects = [
   {
     title: "Livraison e-commerce",
-    langage: "À préciser",
-    framework: "À préciser",
+    langage: "JavaScript",
+    framework: "Next.js, React, Tailwind CSS et MongoDB",
     typeProjet: "Projet scolaire",
-    summary: "Conception d'un système pour organiser le parcours des commandes, de leur préparation à leur livraison.",
-    contexte: "Ce projet porte sur la mise en place d'un système de livraison associé à une activité de commerce en ligne. Il faut prendre en compte le parcours d'une commande après son achat : préparation, prise en charge, acheminement et remise au client. L'objectif est de rendre ces étapes compréhensibles et de faciliter leur suivi.",
-    description: "La solution doit structurer les informations utiles au traitement d'une livraison et permettre de suivre l'évolution d'une commande. La réflexion couvre les différents acteurs concernés, les états possibles d'une livraison et la circulation des informations entre la commande et son acheminement. Les fonctionnalités finales, les choix techniques et les éventuelles interfaces seront ajoutés lorsque le périmètre du projet sera confirmé.",
-    link: {},
+    summary: "Application web de livraison pour accompagner le traitement des commandes d'un commerce en ligne.",
+    contexte: "Projet de conception d'un système de livraison e-commerce. Le développement a commencé avec React, puis le projet a évolué vers Next.js. L'application s'appuie sur Tailwind CSS pour l'interface et MongoDB pour le stockage des données côté serveur.",
+    description: "Le projet vise à structurer le parcours des commandes et les informations nécessaires à leur livraison. L'interface est développée avec Next.js et Tailwind CSS, tandis que MongoDB sert de base de données pour le back-end. Le passage d'une première approche en React vers Next.js a permis de faire évoluer l'organisation de l'application. Les fonctionnalités détaillées et les choix d'architecture pourront être précisés à partir du dépôt du projet.",
+    link: { site: "https://github.com/Swaayvee/livraison-ecommerce" },
     images: {},
-    competences: ["Analyse d'un besoin métier", "Modélisation d'un processus", "Structuration des données liées aux commandes", "Conception d'une solution e-commerce", "Prise en compte du suivi utilisateur"],
-    bilan: "Ce projet permet de travailler sur la traduction d'un besoin métier en étapes et informations concrètes. Le bilan sera complété après la réalisation, avec les choix retenus et les difficultés rencontrées."
+    competences: ["Développement d'une application avec React et Next.js", "Création d'interfaces avec Tailwind CSS", "Stockage de données avec MongoDB", "Conception d'un parcours de livraison e-commerce", "Évolution de l'architecture d'une application"],
+    bilan: "Ce projet m'a permis de faire évoluer une première version en React vers une application Next.js et de mettre en pratique l'association d'une interface web avec une base de données MongoDB."
   },
   {
     title: "Site de l’Office du commerce",
-    langage: "À préciser",
-    framework: "À préciser",
-    typeProjet: "Projet scolaire",
-    summary: "Création d'un site pour présenter l’Office du commerce et rendre ses informations plus accessibles.",
-    contexte: "Ce projet consiste à concevoir un site web pour l’Office du commerce. Le site doit aider les visiteurs à comprendre le rôle de la structure et à trouver facilement les informations qu'elle souhaite communiquer. Le contenu doit être organisé en fonction des besoins du public et des objectifs de l'Office.",
-    description: "Le travail comprend la réflexion sur l'arborescence, la hiérarchie des informations et la présentation des contenus. L'interface doit rester lisible et utilisable sur différents écrans, avec une navigation simple et des pages cohérentes entre elles. Le détail des fonctionnalités, la répartition du travail, les technologies utilisées et les contraintes du commanditaire restent à confirmer pour décrire précisément la réalisation.",
+    langage: "JavaScript et PHP",
+    framework: "React, Symfony, PostgreSQL, Docker et Traefik",
+    typeProjet: "Projet scolaire · En cours",
+    summary: "Portail numérique pour orienter commerçants, artisans, porteurs de projet et communes vers les services de l'Office.",
+    contexte: "SAÉ réalisée en équipe de cinq à l'IUT de Montpellier-Sète pour l'Office du Commerce et de l'Artisanat Hérault Méditerranée. Le portail doit centraliser l'accès aux dispositifs d'accompagnement, aux démarches d'installation, aux ressources, aux actualités, aux événements et aux demandes de contact.",
+    description: "Le projet est en cours de réalisation. Le portail est conçu comme une porte d'entrée vers les services de l'Office, avec une navigation organisée selon les besoins des commerçants, artisans, porteurs de projet, communes et visiteurs. L'architecture sépare un front-end React d'une API REST Symfony en PHP ; les données sont gérées dans PostgreSQL. Docker sert à conteneuriser les services et Traefik est prévu comme reverse proxy. Le cahier des charges prend aussi en compte l'accessibilité, l'adaptation mobile, l'écoconception et la protection des données.",
     link: {},
     images: {},
-    competences: ["Analyse des besoins d'un commanditaire", "Organisation et hiérarchisation des contenus", "Conception d'une arborescence", "Conception d'une interface responsive", "Communication autour d'un projet web"],
-    bilan: "Ce projet met l'accent sur la compréhension d'un besoin de communication et sa traduction en une structure de site claire. Le bilan sera complété avec les retours du commanditaire et les choix réalisés pendant le développement."
+    competences: ["Analyse d'un cahier des charges et des besoins d'un commanditaire", "Conception d'une architecture front-end et API", "Développement avec React et Symfony", "Modélisation et gestion de données avec PostgreSQL", "Conteneurisation avec Docker", "Travail en équipe et prise en compte des contraintes d'accessibilité et de RGPD"],
+    bilan: "Projet en cours. Il me permet de travailler en équipe sur un portail destiné à un commanditaire réel, depuis l'analyse des besoins jusqu'à la conception et au développement d'une solution complète. Le bilan sera enrichi à mesure que le projet avance."
   },
   {
     title: "Portfolio",

@@ -113,12 +113,14 @@ const PageProject = () => {
 
             <div className="flex flex-wrap gap-4 pt-4">
               {link && link.site && (
-                <RouterLink
-                  to={link.site}
+                <a
+                  href={link.site}
+                  target={link.site.startsWith("http") ? "_blank" : undefined}
+                  rel={link.site.startsWith("http") ? "noreferrer" : undefined}
                   className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-black font-semibold hover:bg-neutral-200 transition-colors"
                 >
                   Voir le site
-                </RouterLink>
+                </a>
               )}
               
               {link && link.code && (
