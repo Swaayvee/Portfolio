@@ -1,27 +1,24 @@
 import { useState } from "react";
 import Nav from "../molecule/Nav";
-import Contact from "../molecule/Contact";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 z-50 w-full bg-neutral-950/40 backdrop-blur-2xl border-b border-white/10 transition-all duration-500 shadow-[0_4px_32px_rgba(0,0,0,0.4)]">
-      <div className="flex justify-between items-center py-3 px-6 md:px-10">
+    <header className="fixed top-0 z-50 w-full border-b border-neutral-800 bg-neutral-950/90 backdrop-blur-xl">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-8">
         <div className="hidden md:flex w-full justify-between items-center">
           <Nav />
-          <Contact />
         </div>
 
         <div className="md:hidden w-full flex justify-end">
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="text-white p-1 hover:bg-neutral-800 rounded transition-colors"
-            aria-label="Toggle menu"
+            className="rounded-lg border border-neutral-700 px-3 py-2 text-sm text-neutral-200"
+            aria-label={isOpen ? "Fermer le menu" : "Ouvrir le menu"}
+            aria-expanded={isOpen}
           >
-            <span className="material-symbols-outlined text-3xl">
-              {isOpen ? "close" : "menu"}
-            </span>
+            {isOpen ? "Fermer" : "Menu"}
           </button>
         </div>
       </div>
@@ -31,10 +28,8 @@ const Header = () => {
           isOpen ? "max-h-[500px] opacity-100" : "max-h-0 opacity-0"
         }`}
       >
-        <div className="flex flex-col items-center gap-6 py-8">
+        <div className="flex flex-col items-center gap-4 py-6">
           <Nav className="flex-col w-full" onClick={() => setIsOpen(false)} />
-          <div className="w-16 h-px bg-neutral-800"></div>
-          <Contact />
         </div>
       </div>
     </header>
