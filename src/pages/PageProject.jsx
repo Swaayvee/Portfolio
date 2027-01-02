@@ -155,6 +155,14 @@ const PageProject = () => {
           </div>
 
           <div className="lg:col-span-5 lg:justify-center flex flex-col gap-6">
+            {title === "Apprentissage du COBOL" ? (
+              <div className="space-y-4">
+                <button className="block w-full overflow-hidden rounded-2xl border border-neutral-700 bg-neutral-950/60" onClick={() => images?.code && setSelectedImage(images.code)}>
+                  {images?.code ? <img src={images.code} alt="Capture du programme COBOL" className="max-h-[28rem] w-full object-contain" /> : <div className="flex min-h-56 items-center justify-center text-sm text-neutral-400">Extrait de code COBOL</div>}
+                </button>
+              </div>
+            ) : (
+              <>
             <div className="relative aspect-video w-full rounded-2xl overflow-hidden border border-neutral-700 bg-neutral-800 group shadow-2xl">
               {images && images.main ? (
                 <button
@@ -213,6 +221,8 @@ const PageProject = () => {
                 )}
               </div>
             </div>
+              </>
+            )}
           </div>
         </div>
       </section>

@@ -5,23 +5,43 @@ import Link from "./../components/atom/Link";
 
 const projects = [
   {
-    title: "Livraison e-commerce",
+    title: "Apprentissage du COBOL",
+    period: "Depuis novembre 2026 · En cours",
+    langage: "COBOL",
+    framework: "Projet personnel · Depuis novembre 2026",
+    typeProjet: "Projet personnel · Depuis novembre 2026 · En cours",
+    summary: "Découverte progressive du COBOL comme défi personnel autour d'un langage peu maîtrisé.",
+    contexte: "J'ai commencé à apprendre le COBOL par curiosité et comme défi personnel. Le fait que peu de personnes le maîtrisent et qu'il existe un marché autour de cette technologie m'a donné envie de m'y intéresser.",
+    description: "Je découvre actuellement les bases du langage et j'en suis aux conditions et aux structures de sélection de type SWITCH/CASE. L'objectif est de progresser étape par étape et, à terme, de pouvoir écrire et comprendre de petits programmes en COBOL. Ce projet est en cours : les notions et réalisations seront complétées au fil de mon apprentissage.",
+    codeFile: "/assets/COBOL/operations.cob",
+    link: {},
+    images: { code: "/assets/Cobol/code-operation.png" },
+    competences: ["Découverte de la syntaxe COBOL", "Écriture de conditions", "Utilisation de structures de sélection", "Apprentissage autonome d'un nouveau langage"],
+    bilan: "Apprentissage en cours. La capture du programme commenté et le fichier source illustrent les notions déjà travaillées."
+  },
+  {
+    title: "Stage — RelayFlow",
     langage: "JavaScript",
     framework: "Next.js, React, Tailwind CSS et MongoDB",
-    typeProjet: "Projet scolaire",
-    summary: "Application web de livraison pour accompagner le traitement des commandes d'un commerce en ligne.",
-    contexte: "Projet de conception d'un système de livraison e-commerce. Le développement a commencé avec React, puis le projet a évolué vers Next.js. L'application s'appuie sur Tailwind CSS pour l'interface et MongoDB pour le stockage des données côté serveur.",
-    description: "Le projet vise à structurer le parcours des commandes et les informations nécessaires à leur livraison. L'interface est développée avec Next.js et Tailwind CSS, tandis que MongoDB sert de base de données pour le back-end. Le passage d'une première approche en React vers Next.js a permis de faire évoluer l'organisation de l'application. Les fonctionnalités détaillées et les choix d'architecture pourront être précisés à partir du dépôt du projet.",
-    link: { site: "https://github.com/Swaayvee/livraison-ecommerce" },
-    images: {},
-    competences: ["Développement d'une application avec React et Next.js", "Création d'interfaces avec Tailwind CSS", "Stockage de données avec MongoDB", "Conception d'un parcours de livraison e-commerce", "Évolution de l'architecture d'une application"],
-    bilan: "Ce projet m'a permis de faire évoluer une première version en React vers une application Next.js et de mettre en pratique l'association d'une interface web avec une base de données MongoDB."
+    typeProjet: "Stage · S4 · 24 juin – 19 août 2026",
+    summary: "Conception et développement de RelayFlow, une application web de gestion et de suivi de livraisons e-commerce.",
+    contexte: "Stage réalisé au LIRMM, dans l'équipe SLICE, du 24 juin au 19 août 2026. Le sujet initial portait sur l'automatisation d'un drone, puis le stage a été réorienté vers RelayFlow, une application web destinée à gérer le parcours d'une livraison, de sa création à la remise du colis au client. Les besoins ont été précisés progressivement avec le tuteur, en l'absence de cahier des charges complet.",
+    description: "J'ai conçu et développé une application prenant en compte plusieurs rôles (commerçant, livreur, manager, super manager et client), différents modes d'attribution, le suivi public, la géolocalisation, le calcul d'itinéraires, les signalements, la messagerie et les notifications. J'ai également participé à la conception de l'architecture et du modèle de données ainsi qu'à la création d'une API REST destinée à une application métier externe. Une difficulté importante a été de sécuriser cette API : contrôler l'authentification, les rôles et les actions autorisées, et filtrer les données selon l'utilisateur. Le projet a été testé et déployé ; certaines limites et pistes de reprise sont documentées dans le rapport.",
+    link: {},
+    images: {
+      main: "/assets/Stage-RelayFlow/page-commercant.png",
+      other: "/assets/Stage-RelayFlow/suivi-public.png",
+      code: "/assets/Stage-RelayFlow/code-statut-livraison.png",
+    },
+    competences: ["Analyse et formalisation progressive des besoins", "Conception d'architecture et de modèles de données", "Développement front-end avec React, Next.js et Tailwind CSS", "Développement d'API REST et logique métier", "Persistance avec MongoDB et MongoDB Atlas", "Tests, sécurité et gestion des rôles", "Cartographie et géolocalisation avec Leaflet, OpenStreetMap et OSRM"],
+    bilan: "Ce stage a confirmé mon intérêt pour le développement. J'ai découvert le fonctionnement d'un laboratoire de recherche et le travail avec des délais courts : certaines modifications devaient être réalisées en un ou deux jours, parfois en reprenant une grande partie du site. Le contexte et les complications du stage ne représentent pas entièrement le fonctionnement habituel d'une entreprise, mais cette expérience m'a appris à m'adapter, à prioriser et à avancer sur un projet web complexe."
   },
   {
     title: "Site de l’Office du commerce",
+    period: "S5 · 2026-2027",
     langage: "JavaScript et PHP",
     framework: "React, Symfony, PostgreSQL, Docker et Traefik",
-    typeProjet: "Projet scolaire · En cours",
+    typeProjet: "SAÉ · S5 · En cours",
     summary: "Portail numérique pour orienter commerçants, artisans, porteurs de projet et communes vers les services de l'Office.",
     contexte: "SAÉ réalisée en équipe de cinq à l'IUT de Montpellier-Sète pour l'Office du Commerce et de l'Artisanat Hérault Méditerranée. Le portail doit centraliser l'accès aux dispositifs d'accompagnement, aux démarches d'installation, aux ressources, aux actualités, aux événements et aux demandes de contact.",
     description: "Le projet est en cours de réalisation. Le portail est conçu comme une porte d'entrée vers les services de l'Office, avec une navigation organisée selon les besoins des commerçants, artisans, porteurs de projet, communes et visiteurs. L'architecture sépare un front-end React d'une API REST Symfony en PHP ; les données sont gérées dans PostgreSQL. Docker sert à conteneuriser les services et Traefik est prévu comme reverse proxy. Le cahier des charges prend aussi en compte l'accessibilité, l'adaptation mobile, l'écoconception et la protection des données.",
@@ -32,9 +52,10 @@ const projects = [
   },
   {
     title: "Portfolio",
+    period: "S3 · En évolution",
     langage: "JavaScript et JSX",
     framework: "React et TailwindCSS",
-    typeProjet: "Projet scolaire",
+    typeProjet: "Projet personnel · S3 · En évolution",
     summary:
       "Mon site personnel et vitrine de mes projets avec un système de navigation intuitif.",
     contexte:
@@ -61,9 +82,10 @@ const projects = [
   },
   {
     title: "To-do list",
+    period: "Juillet – août 2025",
     langage: "HTML,CSS et TypeScript",
     framework: "Angular",
-    typeProjet: "Projet personnel",
+    typeProjet: "Projet personnel · juillet – août 2025",
     summary:
       "Application de gestion de tâches simple et efficace avec un système de date et priorité.",
     contexte:
@@ -89,9 +111,10 @@ const projects = [
   },
   {
     title: "Co Vote",
+    period: "S3 · 2025-2026",
     langage: "HTML et PHP",
     framework: "TailwindCSS",
-    typeProjet: "Projet scolaire",
+    typeProjet: "SAÉ · S3 · 2025-2026",
     summary:
       "Plateforme de vote similaire à un réseau social permettant de donner son avis en votant.",
     contexte:
@@ -118,9 +141,10 @@ const projects = [
   },
   {
     title: "Pokemon TCG",
+    period: "BUT 1 · S2",
     langage: "Java",
     framework: "JavaFX",
-    typeProjet: "Projet scolaire",
+    typeProjet: "Projet scolaire · BUT 1 · S2",
     summary:
       "Simulation interactive du jeu de cartes Pokémon avec interface graphique et gestion des combats.",
     contexte:
@@ -157,13 +181,19 @@ const PageHome = () => {
     <div className="flex flex-col gap-20 p-4 pb-10">
       <APropos />
       <FuturPro />
-      <div
-        className="flex flex-row flex-wrap items-center justify-around gap-y-20 gap-x-10"
-        id="projects"
-      >
-        {projects.map((project, index) => (
+      <section id="projects" className="mx-auto w-full max-w-7xl space-y-8 px-2">
+        <div className="max-w-2xl space-y-2">
+          <p className="text-sm font-medium uppercase tracking-[0.18em] text-neutral-500">Sélection</p>
+          <h2 className="text-3xl font-semibold tracking-tight text-white">Mes projets</h2>
+          <p className="text-neutral-400">Projets récents et réalisations précédentes, avec leur contexte et les technologies utilisées.</p>
+        </div>
+        <div className="grid grid-cols-1 items-stretch gap-5 md:grid-cols-2 xl:grid-cols-3">
+        {[...projects].sort((a, b) => {
+          const order = ["Apprentissage du COBOL", "Site de l’Office du commerce", "Stage — RelayFlow", "Portfolio", "Co Vote", "To-do list", "Pokemon TCG"];
+          return order.indexOf(a.title) - order.indexOf(b.title);
+        }).map((project) => (
           <Link
-            key={index}
+            key={project.title}
             to={`/project/${project.title.toLowerCase().replace(/\s+/g, "-")}`}
             state={{ ...project }}
           >
@@ -184,16 +214,8 @@ const PageHome = () => {
             </Card>
           </Link>
         ))}
-      </div>
-      <div className="flex justify-center">
-        <a
-          href="/assets/cv.pdf"
-          download="CV_Touron_Arthur.pdf"
-          className="flex items-center gap-1 border border-white p-2 rounded-lg hover:bg-white hover:text-neutral-950 transition-all duration-750"
-        >
-          Télécharger mon CV
-        </a>
-      </div>
+        </div>
+      </section>
     </div>
   );
 };

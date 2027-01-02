@@ -7,8 +7,8 @@ const Card = ({ title, langage, framework, typeProjet, children }) => {
     : "";
 
   return (
-    <div className="w-full max-w-md min-h-[390px] flex flex-col items-start gap-4 border border-neutral-800 rounded-2xl bg-neutral-900/50 hover:border-neutral-600 transition-colors p-5">
-      <h2 className="text-xl font-semibold">{title}</h2>
+    <div className="group w-full h-full flex flex-col items-start gap-4 border border-neutral-800 rounded-2xl bg-neutral-900/60 hover:border-neutral-600 hover:bg-neutral-900 transition-colors p-5">
+      <h2 className="text-xl font-semibold text-white">{title}</h2>
       <div className="w-full flex-1 min-h-0 rounded-lg">
         <div className="w-full h-full overflow-y-auto flex flex-col">
           <div className="text-sm flex flex-col gap-y-2 px-3">
